@@ -1,0 +1,449 @@
+{
+ "style": "B9",
+ "ratio": "9:16",
+ "output": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "lead": 0.6,
+ "total": 42.6,
+ "scenes": [
+  {
+   "id": "A",
+   "cut": 0,
+   "end": 22.92,
+   "items": [
+    {
+     "type": "beat",
+     "gid": "emma",
+     "cue": 0.05,
+     "start": 0.08,
+     "end": 1.379,
+     "note": "Two friends: Emma drawn first"
+    },
+    {
+     "type": "beat",
+     "gid": "leo",
+     "cue": 0.85,
+     "start": 1.459,
+     "end": 2.637,
+     "note": "second friend"
+    },
+    {
+     "type": "beat",
+     "gid": "coins",
+     "cue": 1.83,
+     "start": 2.717,
+     "end": 3.385,
+     "note": "Same habit: each holds a saved coin"
+    },
+    {
+     "type": "beat",
+     "gid": "q1",
+     "cue": 2.85,
+     "start": 3.465,
+     "end": 3.574,
+     "note": "Very different results"
+    },
+    {
+     "type": "beat",
+     "gid": "name-emma",
+     "cue": 4.92,
+     "start": 4.92,
+     "end": 5.593,
+     "note": "name Emma"
+    },
+    {
+     "type": "beat",
+     "gid": "axis",
+     "cue": 5.22,
+     "start": 5.673,
+     "end": 6.497,
+     "note": "starts at twenty-five: age axis"
+    },
+    {
+     "type": "beat",
+     "gid": "emma-bar",
+     "cue": 6.66,
+     "start": 6.66,
+     "end": 8.008,
+     "note": "saves $100 a month"
+    },
+    {
+     "type": "beat",
+     "gid": "emma-stop",
+     "cue": 8.8,
+     "start": 8.8,
+     "end": 9.777,
+     "note": "stops at thirty-five"
+    },
+    {
+     "type": "beat",
+     "gid": "leo-wait",
+     "cue": 10.57,
+     "start": 10.57,
+     "end": 11.388,
+     "note": "Leo waits: dashed gap 25–35"
+    },
+    {
+     "type": "beat",
+     "gid": "leo-bar",
+     "cue": 11.75,
+     "start": 11.75,
+     "end": 12.395,
+     "note": "Leo starts at 35 and keeps going"
+    },
+    {
+     "type": "beat",
+     "gid": "leo-65",
+     "cue": 14.39,
+     "start": 14.39,
+     "end": 14.76,
+     "note": "until sixty-five"
+    },
+    {
+     "type": "beat",
+     "gid": "putin",
+     "cue": 15.67,
+     "start": 15.67,
+     "end": 17.71,
+     "note": "Leo puts in three times more"
+    },
+    {
+     "type": "beat",
+     "gid": "q2",
+     "cue": 17.83,
+     "start": 17.83,
+     "end": 19.281,
+     "note": "who ends up with more? (assumption shown)"
+    },
+    {
+     "type": "beat",
+     "gid": "result",
+     "cue": 19.72,
+     "start": 19.72,
+     "end": 21.382,
+     "note": "Emma: $140k vs $122k"
+    },
+    {
+     "type": "beat",
+     "gid": "grow",
+     "cue": 20.94,
+     "start": 21.462,
+     "end": 22.531,
+     "note": "more time to grow: Emma's curve keeps rising to 65"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "cut": 22.92,
+   "end": 30.68,
+   "items": [
+    {
+     "type": "beat",
+     "gid": "chain",
+     "cue": 22.95,
+     "start": 23,
+     "end": 25.511,
+     "note": "every year growth earns growth: coin → bigger coin"
+    },
+    {
+     "type": "beat",
+     "gid": "slope",
+     "cue": 25.2,
+     "start": 25.591,
+     "end": 26.2,
+     "note": "snowball … downhill: the hill"
+    },
+    {
+     "type": "beat",
+     "gid": "ball",
+     "cue": 25.74,
+     "start": 26.28,
+     "end": 26.513,
+     "note": "the snowball at the top"
+    },
+    {
+     "type": "drag",
+     "gid": "ball",
+     "cue": 26.5,
+     "start": 26.593,
+     "end": 28.193,
+     "note": "rolling downhill: select the drawn snowball and drag it down the slope, land, release"
+    },
+    {
+     "type": "beat",
+     "gid": "big",
+     "cue": 27.87,
+     "start": 28.243,
+     "end": 28.523,
+     "note": "the bigger it gets"
+    },
+    {
+     "type": "beat",
+     "gid": "faster",
+     "cue": 28.77,
+     "start": 28.77,
+     "end": 30.209,
+     "note": "the faster it grows"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "cut": 30.68,
+   "end": 42.6,
+   "items": [
+    {
+     "type": "beat",
+     "gid": "timeline",
+     "cue": 30.6,
+     "start": 30.76,
+     "end": 32.281,
+     "note": "best time to start? a time line"
+    },
+    {
+     "type": "beat",
+     "gid": "earlier",
+     "cue": 32.74,
+     "start": 32.74,
+     "end": 33.715,
+     "note": "earlier than you think"
+    },
+    {
+     "type": "beat",
+     "gid": "you",
+     "cue": 34.16,
+     "start": 34.16,
+     "end": 35.755,
+     "note": "second best time: you"
+    },
+    {
+     "type": "beat",
+     "gid": "today",
+     "cue": 35.98,
+     "start": 35.98,
+     "end": 37.844,
+     "note": "is today: calendar page"
+    },
+    {
+     "type": "beat",
+     "gid": "sprout",
+     "cue": 37.2,
+     "start": 37.924,
+     "end": 38.5,
+     "note": "ending: something small starts growing"
+    },
+    {
+     "type": "beat",
+     "gid": "check",
+     "cue": 38.8,
+     "start": 38.8,
+     "end": 38.86,
+     "note": "ending: today checked"
+    }
+   ]
+  }
+ ],
+ "drags": [
+  {
+   "gid": "ball",
+   "dx": 200,
+   "dy": 141.4,
+   "t0": 26.593328484309826,
+   "acq": 0.3,
+   "move": 0.9,
+   "settle": 0.15,
+   "rel": 0.25,
+   "t1": 26.893328484309826,
+   "t2": 27.793328484309825,
+   "t3": 27.943328484309824,
+   "t4": 28.193328484309824,
+   "from_bbox_logical": [
+    60.63208900680411,
+    210.9329273551665,
+    92.04755521978922,
+    243.3872825707408
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "text": "Two friends.",
+   "start": 0.54,
+   "end": 1.781,
+   "width": 96.20000000000002
+  },
+  {
+   "text": "Same habit.",
+   "start": 1.771,
+   "end": 2.802,
+   "width": 92.04000000000002
+  },
+  {
+   "text": "Very different results.",
+   "start": 2.792,
+   "end": 4.822,
+   "width": 171.08000000000004
+  },
+  {
+   "text": "Emma starts at twenty-five.",
+   "start": 4.859,
+   "end": 6.61,
+   "width": 218.92000000000002
+  },
+  {
+   "text": "She saves a hundred dollars a month…",
+   "start": 6.6,
+   "end": 8.747,
+   "width": 305.4999999999999
+  },
+  {
+   "text": "and stops at thirty-five.",
+   "start": 8.737,
+   "end": 10.523,
+   "width": 184.59999999999997
+  },
+  {
+   "text": "Leo waits.",
+   "start": 10.513,
+   "end": 11.696,
+   "width": 77.74
+  },
+  {
+   "text": "He starts at thirty-five,",
+   "start": 11.686,
+   "end": 13.275,
+   "width": 180.18
+  },
+  {
+   "text": "and keeps going until sixty-five.",
+   "start": 13.265,
+   "end": 15.62,
+   "width": 246.21999999999994
+  },
+  {
+   "text": "Leo puts in three times more money.",
+   "start": 15.61,
+   "end": 17.779,
+   "width": 286.5199999999999
+  },
+  {
+   "text": "So who ends up with more?",
+   "start": 17.769,
+   "end": 19.672,
+   "width": 219.17999999999995
+  },
+  {
+   "text": "Emma.",
+   "start": 19.662,
+   "end": 20.844,
+   "width": 49.92
+  },
+  {
+   "text": "Her money simply had",
+   "start": 20.881,
+   "end": 21.924,
+   "width": 172.38
+  },
+  {
+   "text": "more time to grow.",
+   "start": 21.914,
+   "end": 23.468,
+   "width": 147.16
+  },
+  {
+   "text": "Every year, growth earns growth,",
+   "start": 23.504,
+   "end": 25.686,
+   "width": 264.1599999999999
+  },
+  {
+   "text": "like a snowball rolling downhill.",
+   "start": 25.676,
+   "end": 27.822,
+   "width": 235.2999999999999
+  },
+  {
+   "text": "The bigger it gets,",
+   "start": 27.812,
+   "end": 28.716,
+   "width": 142.22000000000003
+  },
+  {
+   "text": "the faster it grows.",
+   "start": 28.706,
+   "end": 30.503,
+   "width": 149.24
+  },
+  {
+   "text": "So the best time to start?",
+   "start": 30.54,
+   "end": 32.64,
+   "width": 203.32000000000002
+  },
+  {
+   "text": "Earlier than you think.",
+   "start": 32.676,
+   "end": 34.114,
+   "width": 171.33999999999997
+  },
+  {
+   "text": "The second best time…",
+   "start": 34.104,
+   "end": 35.926,
+   "width": 180.18
+  },
+  {
+   "text": "is today.",
+   "start": 35.916,
+   "end": 37.469,
+   "width": 64.22
+  }
+ ],
+ "sfx": [
+  {
+   "t": 26.713328484309827,
+   "id": "select",
+   "gain": 0.5
+  },
+  {
+   "t": 27.963328484309823,
+   "id": "click",
+   "gain": 0.45
+  },
+  {
+   "t": 7.757828396482077,
+   "id": "coins",
+   "gain": 0.32
+  },
+  {
+   "t": 17.40962935494036,
+   "id": "coins",
+   "gain": 0.38
+  },
+  {
+   "t": 21.40178819074788,
+   "id": "confirm",
+   "gain": 0.35
+  },
+  {
+   "t": 38.880120908842116,
+   "id": "confirm",
+   "gain": 0.4
+  }
+ ],
+ "warnings": [
+  "A/leo: starts 0.61s after its spoken cue",
+  "A/coins: starts 0.89s after its spoken cue",
+  "A/q1: starts 0.61s after its spoken cue",
+  "A/axis: starts 0.45s after its spoken cue",
+  "A/grow: starts 0.52s after its spoken cue",
+  "B/slope: starts 0.39s after its spoken cue",
+  "B/ball: starts 0.54s after its spoken cue",
+  "B/big: starts 0.37s after its spoken cue",
+  "C/sprout: starts 0.72s after its spoken cue"
+ ]
+}
